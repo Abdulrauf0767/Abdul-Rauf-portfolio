@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Ancizar+Serif:ital,wght@0,300..900;1,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Quicksand:wght@300..700&display=swap');
+
+body {
+  background-color: #000000;
+  color: white; /* Optional: for text visibility */
+}
+
+/* Scrollbar Styles */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000000; /* black track */
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #7cc1b7; /* thumb color */
+  border-radius: 8px;
+  border: 2px solid #000000; /* matches background */
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #7cc1b7 #000000;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
